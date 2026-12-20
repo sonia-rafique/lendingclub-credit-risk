@@ -1,0 +1,8 @@
+streamlit
+plotly
+joblib
+numpy
+pandas
+scikit-learn
+tensorflow
+reportlab
